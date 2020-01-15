@@ -34,13 +34,21 @@ _- Imagine that an hour of your time is worth,000: Your results would be incredi
 _- “Busyness” Isn’t a Badge of Honor; It’s a Sign of Weakness ( Being busy is a form of mental laziness)._
 
 _- “The most successful people I know are not busy. They’re focused.” :  Are you focused, making tangible action steps towards what truly matters? , Extremely successful people don’t tolerate busywork or distraction. They have crystal clear vision on their goals and do what they need to do to get there every single day._
+
 _- “busyness and exhaustion should be your enemy. If you’re chronically stressed and up late working, you’re doing something wrong. Do less. But do what you do with complete, hard focus. Then when you’re done be done, and go enjoy the rest of your day.” _
+
 _- “When you have less time available for work, you have to make better choices about what to work on (and what not to).”_
+
 _- If you let people know your time is free and low-valued, people will treat it as such, but if you teach people that your time is expensive, important, and valuable, then people will respond in kind._
+
 _- If you don’t treat yourself and your time with respect, you will become unhappy, resentful, and tired. Your body and mind long for mastery and freedom; you can’t have those things if your time is cheap and easily taken._
+
 _- “The difference between successful people and really successful people is that really successful people say no to almost everything."_
+
 _- Every time you say yes to something, it means you’re saying “no” to a dozen other opportunities. The world’s most successful and extraordinary people say no to almost everything, but yes to a few things, Those few things determine their career, legacy, and livelihood._
+
 _- Value your time at what it deserves to be. The higher the value, the more important and productive work you’ll do — and the less trivial and mindless tasks you’ll get caught in._
+
 
 # How to think like a programmer  
 
@@ -55,19 +63,19 @@ _- Value your time at what it deserves to be. The higher the value, the more imp
 
 # The 5 Whys and Hows 
 
-**## The theory **
+### The theory 
 - The five whys and five hows constitute a questioning process designed to drill down into the details of a problem or a solution and peel away the layers of symptoms.
 - The technique was originally developed by Sakichi Toyoda. He states “that by repeating why five times, the nature of the problem as well as its solution becomes clear.”
 - The five whys are used for drilling down into a problem and the five hows are used to develop the details of a solution to a problem.
 - Both are designed to bring clarity and refinement to a problem statement or a potential solution and get to the root cause or root solution.
 - Edward Hodnet, a British poet, observed, “If you don’t ask the right questions, you don’t get the right answers. A question asked in the right way often points to its own answer.
 
-**## When to Use It**
+### When to Use It
 - When we want to push a team investigating a problem to delve into more details of the root causes, the five whys can be used with brainstorming or the cause-and-effect diagram.
 - The five hows can be used with brainstorming and the solution-and-effect diagram to develop more details of a solution to a problem under consideration.
 - Both methods are techniques to expand the horizon of a team searching for answers. These two techniques force a team to develop a better and more detailed understanding of a problem or solution.
 
-**## How to Use It**
+### How to Use It
 - Draw a box at the top of a piece of flip chart paper and clearly write down the problem or solution to be explored.
 - Below the statement, the box draws five lines in descending order.
 - Ask the “Why” or “How” question five times and write the answers on the lines drawn from numbers one to five.

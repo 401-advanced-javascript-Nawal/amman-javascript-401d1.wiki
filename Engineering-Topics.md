@@ -30,7 +30,9 @@ P.S: As much as 70% of our time should be spent on steps 1-3.
 # Act like you make 000/hr  
 
 _- Imagine that an hour of your time is worth,000: Your results would be incredible. You’d become exponentially more productive, focused, and effective._
+
 _- “Busyness” Isn’t a Badge of Honor; It’s a Sign of Weakness ( Being busy is a form of mental laziness)._
+
 _- “The most successful people I know are not busy. They’re focused.” :  Are you focused, making tangible action steps towards what truly matters? , Extremely successful people don’t tolerate busywork or distraction. They have crystal clear vision on their goals and do what they need to do to get there every single day._
 _- “busyness and exhaustion should be your enemy. If you’re chronically stressed and up late working, you’re doing something wrong. Do less. But do what you do with complete, hard focus. Then when you’re done be done, and go enjoy the rest of your day.” _
 _- “When you have less time available for work, you have to make better choices about what to work on (and what not to).”_

@@ -1,4 +1,4 @@
-**#  Solving Problems  **
+# Solving Problems 
 
 ## -- A simple set of steps -- 
 1. Read the problem completely twice :
@@ -27,7 +27,7 @@
 P.S: As much as 70% of our time should be spent on steps 1-3.
 
 
-**# Act like you make 000/hr  **
+# Act like you make 000/hr  
 
 _- Imagine that an hour of your time is worth,000: Your results would be incredible. You’d become exponentially more productive, focused, and effective._
 _- “Busyness” Isn’t a Badge of Honor; It’s a Sign of Weakness ( Being busy is a form of mental laziness)._
@@ -40,7 +40,7 @@ _- “The difference between successful people and really successful people is t
 _- Every time you say yes to something, it means you’re saying “no” to a dozen other opportunities. The world’s most successful and extraordinary people say no to almost everything, but yes to a few things, Those few things determine their career, legacy, and livelihood._
 _- Value your time at what it deserves to be. The higher the value, the more important and productive work you’ll do — and the less trivial and mindless tasks you’ll get caught in._
 
-**# How to think like a programmer  **
+# How to think like a programmer  
 
 ### - “Everyone in this country should learn to program a computer because it teaches you to think.” — Steve Jobs
 ### - what should you do when you encounter a new problem? 
@@ -51,7 +51,7 @@ _- Value your time at what it deserves to be. The higher the value, the more imp
 5. Practice: Don’t expect to be great after just one week. If you want to be a good problem-solver, solve a lot of problems!
 
 
-**# The 5 Whys and Hows **
+# The 5 Whys and Hows 
 
 **## The theory **
 - The five whys and five hows constitute a questioning process designed to drill down into the details of a problem or a solution and peel away the layers of symptoms.

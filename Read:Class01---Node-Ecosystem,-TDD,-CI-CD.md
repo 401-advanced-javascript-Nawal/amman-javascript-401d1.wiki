@@ -13,6 +13,7 @@
 
 # Node.js
 1.Node.js is an open-source framework for writing Javascript on your operating system.
+
 2. It is compromised of the V8 Javascript runtime and the NodeAPIs.
 3.V8 supports many features in the latest version of Javascript, called ES6 (or ES2015).
 4.V8 is the Javascript runtime developed for the Chrome browser and is written in C and C++. 
@@ -23,10 +24,15 @@
 
 # package.json
 1. The package.json file is used to describe and configure a Node.js package.
+
 2. The only two fields that are required by a package.json are name and version.
+
 3.we often use npm init or npm init -y to automate the creation of this file.
+
 4. If a package has external dependencies, they are listed by name and version under the field dependencies and devDependencies. 
+
 5. If the package depends on an external package to run, the external package should be listed under dependencies. If the external package is only needed in development (like a testing framework), it should be listed under devDependencies.
+
 6.package.json files can have a scripts field where keys can be associated with UNIX commands. This gives us the ability to create custom automation scripts
 
 

@@ -12,13 +12,13 @@
 
 
 # Node.js
-1.Node.js is an open-source framework for writing Javascript on your operating system.
+1. Node.js is an open-source framework for writing Javascript on your operating system.
 2. It is compromised of the V8 Javascript runtime and the NodeAPIs.
-3.V8 supports many features in the latest version of Javascript, called ES6 (or ES2015).
-4.V8 is the Javascript runtime developed for the Chrome browser and is written in C and C++. 
+3. V8 supports many features in the latest version of Javascript, called ES6 (or ES2015).
+4. V8 is the Javascript runtime developed for the Chrome browser and is written in C and C++. 
 5. The Node APIs are written in C, C++, and Javascript.
 6. Node was developed to enable developers to easily write code with asynchronous input and output (I/O).
-7.Node.js uses an event loop that is driven and non-blocking architecture - this enables Node.js to have very low overhead when it is not running.
+7. Node.js uses an event loop that is driven and non-blocking architecture - this enables Node.js to have very low overhead when it is not running.
 
 
 # package.json

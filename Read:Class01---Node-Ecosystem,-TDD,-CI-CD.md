@@ -23,15 +23,10 @@
 
 # package.json
 1. The package.json file is used to describe and configure a Node.js package.
-
 2. The only two fields that are required by a package.json are name and version.
-
 3.we often use npm init or npm init -y to automate the creation of this file.
-
 4. If a package has external dependencies, they are listed by name and version under the field dependencies and devDependencies. 
-
 5. If the package depends on an external package to run, the external package should be listed under dependencies. If the external package is only needed in development (like a testing framework), it should be listed under devDependencies.
-
 6.package.json files can have a scripts field where keys can be associated with UNIX commands. This gives us the ability to create custom automation scripts
 
 
@@ -79,8 +74,8 @@
 2. You could simply use git to merge code into a master branch.
 
 ### But CI have a lot of patterns can be developed like : 
-1.automate static analysis (lining).
-2.running unit and integration tests.
+1. automate static analysis (lining).
+2. running unit and integration tests.
 3. testing platform support.
 4. enforcing code reviews.
 

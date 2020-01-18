@@ -36,19 +36,19 @@
 
 
 # Semantic Versioning
-1. The Node.js/NPM community follows semantic versioning (“semver”). Semantic versioning describes how to manage version changes to a software product.
-2.Semver formats the version number using a MAJOR.MINOR.PATCH construct.
+1. The Node.js/NPM community follows semantic versioning (“_**semver**_”). Semantic versioning describes how to manage version changes to a software product.
+2._**Semver **_formats the version number using a MAJOR.MINOR.PATCH construct.
 3. You should change a MAJOR version when you make incompatible API changes.
 4.a MINOR version when you add functionality in a backward-compatible manner.
 5. a PATCH version when you make backward-compatible bug fixes.
 
 
 # CommonJS modules
-1.Node.js supports CommonJS modules. These modules enable developers with the ability to organize their code into small files that define specific functionality.
+1. Node.js supports CommonJS modules. These modules enable developers with the ability to organize their code into small files that define specific functionality.
 2. This plays a huge role in allowing Javascript developers to build large and scalable applications.
 3. In a CommonJS module, anything that is assigned to module.exports can be accessible to another module through invoking the require function.
 4. The require function expects a relative or absolute path to the module being imported, like require('./relative/path/to/the/module.js').
-5.CommonJS modules can not be co-dependent.
+5. CommonJS modules can not be co-dependent.
 
 
 # Test-Driven Development
@@ -61,9 +61,9 @@
 4.help developers understand their goals. 
 
 ## TDD Steps : 
-1.RED: Make a plan for the code, Write tests that will run your code and check for expected behaviors, if you run your tests, they should fail (red).
-2.GREEN: Write code to pass the specifications of your tests, without making it perfect. If you succeed, when you run your tests, they should pass (green).
-3. Refactor: Refactor your code for speed, memory optimization, and most importantly readability. Your tests should still pass after this step.
+1. **RED**: Make a plan for the code, Write tests that will run your code and check for expected behaviors, if you run your tests, they should fail (red).
+2. **GREEN**: Write code to pass the specifications of your tests, without making it perfect. If you succeed, when you run your tests, they should pass (green).
+3. **Refactor**: Refactor your code for speed, memory optimization, and most importantly readability. Your tests should still pass after this step.
 
 
 # Running Tests

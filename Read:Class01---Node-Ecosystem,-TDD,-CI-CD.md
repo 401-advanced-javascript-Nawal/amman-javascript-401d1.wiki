@@ -13,7 +13,6 @@
 
 # Node.js
 1.Node.js is an open-source framework for writing Javascript on your operating system.
-
 2. It is compromised of the V8 Javascript runtime and the NodeAPIs.
 3.V8 supports many features in the latest version of Javascript, called ES6 (or ES2015).
 4.V8 is the Javascript runtime developed for the Chrome browser and is written in C and C++. 
@@ -45,7 +44,7 @@
 
 
 # CommonJS modules
-1.Node.js supports CommonJS modules. These modules enable developers with the ability to organize their code into small files that define specific functionality. 
+1.Node.js supports CommonJS modules. These modules enable developers with the ability to organize their code into small files that define specific functionality.
 2. This plays a huge role in allowing Javascript developers to build large and scalable applications.
 3. In a CommonJS module, anything that is assigned to module.exports can be accessible to another module through invoking the require function.
 4. The require function expects a relative or absolute path to the module being imported, like require('./relative/path/to/the/module.js').

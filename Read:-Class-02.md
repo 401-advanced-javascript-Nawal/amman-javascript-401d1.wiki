@@ -1,21 +1,21 @@
-#Functional Programming : 
+# Functional Programming : 
 Functional programming means programming with a distinction between pure code and impure code.
 1. Pure code has no side effects. It’s referentially transparent. It means the same results every time you run it.1. Impure code contains (and often relies on) side effects, so running it twice is different from running it once.
 2. The distinction between pure code and impure code uniquely identifies functional programming and distinguishes it from other paradigms such as procedural and Object Oriented.
 3. Object Oriented is about modeling your solution as communicating objects. Functional programming is about modeling your solution as pure functions.
 
-Pure functions : 
+## Pure functions : 
 1. return a value solely based on what was passed into it.
 2. The idea behind it is that it will be a pure function if it always returns the same result if the same values are passed into it, and it doesn’t modify values outside of ts scope, that makes it independent from any state in the system.
 3. Therefore, a pure function can never mutate data, produce no side effects and can be easily reused.
 
-IMPure functions : 
+## IMPure functions : 
 a non pure function will be a function that makes an API call or returns an unpredictable result.
 
-Higher order functions:
+## Higher order functions:
 is simply a function that operates on other functions. They can take in a function as input, or return one as output.
 
-# Objects and Inheritance
+# # Objects and Inheritance
 JavaScript objects use prototype-based inheritance. Its design is logically similar (but different in implementation) from class inheritance in strictly Object Oriented Programming languages like Java and C#.
 
 It can be loosely described by saying that when methods or properties are attached to object’s prototype they become available for use on that object and its descendants. But this process often takes place behind the scenes.

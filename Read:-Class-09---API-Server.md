@@ -52,6 +52,15 @@ _Adds callback triggers to route parameters, where name is the name of the param
 4. query Middleware : supported for the following Model and Query functions. In query middleware functions, this refers to the query.
 
 
+### Middleware Functions : 
+* Pre middleware functions are executed one after another, when each middleware calls next.
+* post middleware are executed after the hooked method and all of its pre middleware have completed.
+* If your post hook function takes at least 2 parameters, mongoose will assume the second parameter is a next() function that you will call to trigger the next middleware in the sequence.
+* The save() function triggers validate() hooks, because mongoose has a built-in pre('save') hook that calls validate(). This means that all pre('validate') and post('validate') hooks get called before any pre('save') hooks.
+* Mongoose has both query and document hooks for remove().
+
+
+
 
 
 

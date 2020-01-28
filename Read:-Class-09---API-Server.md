@@ -46,6 +46,7 @@ _Adds callback triggers to route parameters, where name is the name of the param
 
 ## Types of Middleware
 1. **document Middleware**: this refers to the document.
+
 2.**model Middleware** : is supported for the following model functions. In model middleware functions, this refers to the model.
 3. **aggregate Middleware**:  is for MyModel.aggregate(). Aggregate middleware executes when you call exec() on an aggregate object. In aggregate middleware, this refers to the aggregation object.
 4. **query Middleware** :supported for the following Model and Query functions. In query middleware functions, this refers to the query.

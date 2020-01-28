@@ -31,6 +31,28 @@ _Method _2: Virtual Population :
 ### In this example, we create a virtual field in teams called players by connecting them with named fields, and then doing a populate as we find/load documents. This “join” happens in real time, as the records are being processed by Mongoose and can be quite slow, although convenient.
 
 
+# router.param(name, callback)
+_Adds callback triggers to route parameters, where name is the name of the parameter and callback is the callback function. Although name is technically optional, using this method without it is deprecated starting with Express v4.11.0 (see below)._
+
+### The parameters of the callback function are:
+1. **req**, the request object.
+2. **res**, the response object.
+3. **next**, indicating the next middleware function.
+4. The value of the name parameter.
+5. The name of the parameter.
+
+# Middleware
+### Middleware (also called pre and post hooks) are functions which are passed control during execution of asynchronous functions. Middleware is specified on the schema level and is useful for writing plugins.
+
+## Types of Middleware
+1. **document Middleware**: this refers to the document.
+2.** model Middleware:** is supported for the following model functions. In model middleware functions, this refers to the model.
+3. **aggregate Middleware **:  is for MyModel.aggregate(). Aggregate middleware executes when you call exec() on an aggregate object. In aggregate middleware, this refers to the aggregation object.
+4. **query Middleware: **supported for the following Model and Query functions. In query middleware functions, this refers to the query.
+
+
+
+
 
 
 

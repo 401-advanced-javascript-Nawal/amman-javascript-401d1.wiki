@@ -36,10 +36,10 @@ _* Common terminology for a queue is_
 4. **Rear** - This is the rear/last Node of the queue.
 5. **Peek **- When you peek you will view the top Node in the queue. If the queue is empty, and you don’t peek, you will receive a NullReferenceException.
 
-**FIFO **=> _First In First Out_
+1. **FIFO **=> _First In First Out_
 This means that the first item in the queue will be the first item out of the queue.
 
-**LILO **=> _Last In Last Out_
+2. **LILO **=> _Last In Last Out_
 This means that the last item in the queue will be the last item out of the queue.
 
 ## Queue Visualization

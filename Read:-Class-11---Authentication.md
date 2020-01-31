@@ -1,8 +1,12 @@
 # User Modeling
 *** Modern web applications need to model sensitive information about their users.**
+
 *** When a users provides an applications with sensitive information, they are trusting that it will not be leaked are misused. **
+
 *** This means that it is a developers responsibility to store that information responsibly. Some information, like emails, user names, and addresses can be stored in plain text, as long as the database is password protected and/or behind a firewall.**
+
 *** Other information, like a users password, should be encrypted using a hashing algorithm before it is ever stored. this prevents anyone (including developers with database permissions) from ever getting access to their password. **
+
 *** Safely using a second model will ensure that no users will accidentally (or maliciously) get access to sensitive information.**
 
 # Cryptography

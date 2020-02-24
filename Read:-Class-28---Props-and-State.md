@@ -20,7 +20,7 @@ _* Each input has an onChange event that we can handle and use to update our for
 * One-way data flow is a way of describing that state can only be passed down the component tree (not up). 
 * If a child wants to pass some data to a parent, the parent can pass a function to the child through props and the child may invoke that function and pass it data for the parent to manage.
 
-*-------------------------------------------------------------------------------------------------------------------------------------------------------*
+*-------------------------------------------------------------------------------------------------------------------*
 
 # Understanding React `setState`
 * React components can, and often do, have a state. A state can be anything but think of things like whether a user is logged in or not and displaying the correct username based on which account is active. Or an array of blog posts. Or if a modal is open or not and which tab within it is active.
@@ -38,9 +38,13 @@ Handling events with React elements is very similar to handling events on DOM el
 
 ### Important Links : 
 https://css-tricks.com/understanding-react-setstate/
+
 https://reactjs.org/docs/handling-events.html
+
 https://reactjs.org/docs/forms.html
+
 https://reactjs.org/docs/state-and-lifecycle.html
+
 https://reactjs.org/docs/components-and-props.html
 
 

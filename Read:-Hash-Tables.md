@@ -91,7 +91,8 @@ _The Contains method will accept a key, and return a bool on if that key exists 
 _The GetHash will accept a key as a string, conduct the hash, and then return the index of the array where the key/value should be placed._
 
 
-
+### To see more examples of HashTables : 
+https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
 
 
 

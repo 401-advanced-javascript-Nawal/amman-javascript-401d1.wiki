@@ -40,6 +40,7 @@ _Hooks solve a wide variety of seemingly unconnected problems in React that we�
 * If you look at a typical React application in React DevTools, you will likely find a “wrapper hell” of components surrounded by layers of providers, consumers, higher-order components, render props, and other abstractions.
 * While we could filter them out in DevTools, this points to a deeper underlying problem: React needs a better primitive for sharing stateful logic.
 * With Hooks, you can extract stateful logic from a component so it can be tested independently and reused.
+
 * _Hooks allow you to reuse stateful logic without changing your component hierarchy_.
 
 ## Complex components become hard to understand
@@ -57,6 +58,7 @@ _* Hooks let you split one component into smaller functions based on what pieces
 * The distinction between function and class components in React and when to use each one leads to disagreements even between experienced React developers.
 * React has been out for about five years, and we want to make sure it stays relevant in the next five years.
 * class components can encourage unintentional patterns that make these optimizations fall back to a slower path. Classes present issues for today’s tools.
+
 _* Hooks let you use more of React’s features without classes._
 
 
